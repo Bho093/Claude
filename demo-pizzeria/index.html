@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Da Nino, pizzeria a Madonnella, Bari</title>
 <meta name="description" content="Pizzeria da asporto e consegna a Madonnella, Bari. Menu con prezzi, ordini su WhatsApp.">
+<meta name="theme-color" content="#c62f1a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;900&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -16,12 +17,11 @@
     --soft:#4d5a50;     /* testo secondario */
     --tomato:#c62f1a;   /* insegna e azioni */
     --tomato-dk:#a32411;
-    --basil:#2f6b3a;    /* stato "aperto", vegetariane */
+    --basil:#2f6b3a;    /* aperto, vegetariane */
     --wa:#1f8f4e;       /* WhatsApp */
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth;scroll-padding-top:64px}
-  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
   body{font:400 17px/1.5 "Sofia Sans",system-ui,sans-serif;background:var(--tile);color:var(--ink);padding-bottom:84px}
   .cond{font-family:"Sofia Sans Extra Condensed",sans-serif;font-weight:900;line-height:.9}
   a{color:inherit}
@@ -31,13 +31,22 @@
   .demo{font-size:13px;color:var(--soft);text-align:center;padding:6px 12px;border-bottom:1px solid var(--flour)}
 
   /* insegna */
-  .sign{background:var(--tomato);color:#fff;padding:28px 0 26px}
-  .sign h1{font-size:clamp(96px,22vw,250px);letter-spacing:-.01em;margin-left:-.04em}
-  .sign-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-top:10px}
-  .sign p{font-size:clamp(18px,2.2vw,22px);font-weight:600;max-width:36ch}
-  .status{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);font-weight:700;font-size:16px;padding:8px 14px;border-radius:6px}
+  .sign{background:var(--tomato);color:#fff;padding:28px 0 30px}
+  .sign .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px 48px;align-items:end}
+  .sign h1{font-size:clamp(84px,19vw,240px);letter-spacing:-.01em;margin-left:-.04em}
+  .sign .lead{font-size:clamp(18px,2.2vw,22px);font-weight:600;max-width:34ch;margin-top:12px}
+  .facts{list-style:none;border-top:2px solid rgba(255,255,255,.35)}
+  .facts li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.25);font-size:16px}
+  .facts li b{font-weight:700}
+  .facts a{color:#fff;font-weight:700}
+  .status{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);font-weight:700;font-size:16px;padding:8px 14px;border-radius:6px;margin-bottom:14px}
   .status::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--basil)}
   .status.closed::before{background:#9aa39c}
+  @media(max-width:760px){
+    .sign{padding:20px 0 22px}
+    .sign .wrap{grid-template-columns:1fr}
+    .facts li{font-size:15px;padding:8px 0}
+  }
 
   /* indice categorie */
   .cats{position:sticky;top:0;z-index:20;background:var(--tile);border-bottom:1px solid var(--flour)}
@@ -45,7 +54,7 @@
   .cats a{display:block;padding:8px 12px;border-radius:6px;text-decoration:none;font-weight:600;white-space:nowrap;color:var(--soft)}
   .cats a:hover,.cats a.on{color:var(--ink);background:var(--flour)}
 
-  /* layout menu + comanda */
+  /* menu + comanda */
   .main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:56px;padding-top:36px;padding-bottom:64px;align-items:start}
   @media(max-width:900px){.main{grid-template-columns:1fr}.ticket-col{display:none}}
 
@@ -59,6 +68,7 @@
   .row .price{font-weight:700;font-size:19px;font-variant-numeric:tabular-nums}
   .row .desc{grid-column:1;color:var(--soft);font-size:15px}
   .row .veg{color:var(--basil);font-weight:600}
+  .row .star{color:var(--tomato);font-weight:700}
   .ctrl{grid-column:2;grid-row:1/3;display:flex;align-items:center;gap:6px}
   .ctrl button{width:40px;height:40px;border-radius:8px;border:0;font:700 22px/1 "Sofia Sans",sans-serif;cursor:pointer}
   .ctrl .add{background:var(--tomato);color:#fff}
@@ -72,17 +82,21 @@
   .ticket::after{content:"";position:absolute;left:-1px;right:-1px;bottom:-10px;height:10px;
     background:linear-gradient(-45deg,transparent 7px,#fff 0) 0 0/14px 10px,linear-gradient(45deg,transparent 7px,#fff 0) 0 0/14px 10px;
     filter:drop-shadow(0 1px 0 var(--flour))}
-  .ticket h2{font-size:40px;margin-bottom:10px}
-  .ticket .empty{color:var(--soft);font-size:15px;padding:8px 0 4px}
+  .order h2{font-size:40px;margin-bottom:10px}
+  .order .empty{color:var(--soft);font-size:15px;padding:8px 0 4px}
   .lines{list-style:none}
   .lines li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--flour);font-size:16px}
   .lines li span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
-  .tot{display:flex;justify-content:space-between;font-weight:700;font-size:20px;padding:12px 0 16px}
+  .lines li.fee{color:var(--soft)}
+  .tot{display:flex;justify-content:space-between;font-weight:700;font-size:20px;padding:12px 0 6px}
+  .tot.bump span:last-child{color:var(--tomato)}
+  .nudge{font-size:14px;color:var(--soft);margin-bottom:14px}
+  .nudge b{color:var(--ink)}
+  .warn{font-size:14px;background:#f3efe4;border-radius:8px;padding:10px 12px;margin-bottom:12px}
 
   .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:52px;border-radius:8px;border:0;font:700 17px "Sofia Sans",sans-serif;cursor:pointer;text-decoration:none}
   .btn-wa{background:var(--wa);color:#fff}
   .btn-wa:hover{background:#18763f}
-  .btn-wa[aria-disabled=true]{background:#c9cec9;pointer-events:none}
   .btn-wa svg{width:22px;height:22px}
 
   .seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:12px}
@@ -91,8 +105,8 @@
   .seg input:checked+span{border-color:var(--ink);background:var(--ink);color:#fff}
   .seg input:focus-visible+span{outline:3px solid var(--tomato);outline-offset:2px}
   .field{margin-bottom:10px}
-  .field label{display:block;font-size:14px;font-weight:600;margin-bottom:3px}
-  .field input,.field select{width:100%;height:44px;border:1.5px solid var(--flour);border-radius:8px;padding:0 12px;font:16px "Sofia Sans",sans-serif;background:#fff;color:var(--ink)}
+  .field label{display:block;font-size:14px;font-weight:600}
+  .field input,.field select{display:block;margin-top:3px;width:100%;height:44px;border:1.5px solid var(--flour);border-radius:8px;padding:0 12px;font:16px "Sofia Sans",sans-serif;background:#fff;color:var(--ink)}
   .hint{font-size:13px;color:var(--soft);margin-top:10px}
 
   /* info */
@@ -111,7 +125,7 @@
 
   footer{border-top:1px solid var(--flour);padding:22px 0 30px;font-size:14px;color:var(--soft)}
 
-  /* barra mobile */
+  /* barra e foglio su telefono */
   .bar{display:none}
   @media(max-width:900px){
     .bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--flour);padding:12px 0;transform:translateY(110%);transition:transform .2s}
@@ -126,19 +140,27 @@
   .sheet{position:fixed;left:0;right:0;bottom:0;max-height:92vh;overflow:auto;z-index:41;background:#fff;border-radius:14px 14px 0 0;padding:20px 20px 24px;transform:translateY(105%);transition:transform .2s}
   .sheet.open{transform:none}
   .sheet .close{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:8px;border:0;background:var(--flour);font:700 20px "Sofia Sans",sans-serif;cursor:pointer}
-  .sheet h2{font-size:40px;margin-bottom:10px}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 
-<div class="demo">Sito dimostrativo: nome, indirizzo, prezzi e orari sono inventati.</div>
+<div class="demo">Sito dimostrativo: nome, indirizzo, telefono, prezzi e orari sono inventati.</div>
 
 <header class="sign">
   <div class="wrap">
-    <h1 class="cond">Da Nino</h1>
-    <div class="sign-row">
-      <p>Pizza da asporto e a domicilio a Madonnella, Bari. Scegli dal menu e mandaci l'ordine su WhatsApp.</p>
+    <div>
+      <h1 class="cond">Da Nino</h1>
+      <p class="lead">Pizza da asporto e a domicilio a Madonnella, Bari. Scegli dal menu e mandaci l'ordine su WhatsApp.</p>
+    </div>
+    <div>
       <span class="status" id="status">Aperto ora</span>
+      <ul class="facts">
+        <li><span>Ritiro al banco</span><b>in circa 20 minuti</b></li>
+        <li><span>Consegna</span><b>in circa 40 minuti</b></li>
+        <li><span>Consegna gratis</span><b>da 20 €</b></li>
+        <li><span>Preferisci chiamare?</span><a href="tel:+390801234567">080 123 4567</a></li>
+      </ul>
     </div>
   </div>
 </header>
@@ -150,7 +172,7 @@
 <div class="wrap main">
   <main id="menu"></main>
   <aside class="ticket-col" aria-label="Il tuo ordine">
-    <div class="ticket" id="ticket"></div>
+    <div class="ticket order" id="ticket"></div>
   </aside>
 </div>
 
@@ -163,7 +185,7 @@
     <div>
       <h2 class="cond">Dove</h2>
       <p class="addr">Via Dante Alighieri, Bari</p>
-      <p>Ritiro al banco nel quartiere Madonnella. Consegniamo a Madonnella, Murat, Libertà e San Pasquale, gratis da 20 €.</p>
+      <p>Ritiro al banco nel quartiere Madonnella. Consegniamo a Madonnella, Murat, Libertà e San Pasquale: 2 € sotto i 20 €, gratis da 20 € in su.</p>
       <a class="link" href="https://www.google.com/maps/search/?api=1&query=Via+Dante+Alighieri+Bari" target="_blank" rel="noopener">Apri in Google Maps</a>
     </div>
   </div>
@@ -178,7 +200,7 @@
   </div>
 </div>
 <div class="sheet-bg" id="bg"></div>
-<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Il tuo ordine">
+<div class="sheet order" id="sheet" role="dialog" aria-modal="true" aria-label="Il tuo ordine">
   <button class="close" id="close" aria-label="Chiudi">×</button>
   <div id="sheet-body"></div>
 </div>
@@ -186,22 +208,22 @@
 <script>
 const MENU = [
   ["Pizze rosse", "Pomodoro San Marzano, impasto a 48 ore, forno a legna.", [
-    ["Margherita","fiordilatte, basilico",6.5,1],
-    ["Marinara","aglio, origano, olio extravergine",5.5,1],
+    ["Margherita","fiordilatte, basilico",6.5,{veg:1,star:"la più ordinata"}],
+    ["Marinara","aglio, origano, olio extravergine",5.5,{veg:1}],
     ["Diavola","fiordilatte, salame piccante",8],
     ["Capricciosa","fiordilatte, cotto, funghi, carciofi, olive",9],
     ["Prosciutto e funghi","fiordilatte, cotto, champignon",8]
   ]],
   ["Pizze bianche", "Senza pomodoro.", [
-    ["Barese","cime di rapa, salsiccia, provola affumicata",10],
-    ["Quattro formaggi","fiordilatte, gorgonzola, provola, grana",8.5,1],
+    ["Barese","cime di rapa, salsiccia, provola affumicata",10,{star:"la nostra specialità"}],
+    ["Quattro formaggi","fiordilatte, gorgonzola, provola, grana",8.5,{veg:1}],
     ["Mortadella e pistacchio","mortadella, pistacchio, stracciatella",11],
     ["Burrata e crudo","pomodorini, burrata a crudo, crudo di Parma",11.5]
   ]],
   ["Fritti", "", [
-    ["Panzerotto","pomodoro e mozzarella",3,1],
-    ["Popizze, 6 pezzi","pastella fritta e sale grosso",3.5,1],
-    ["Patatine","porzione grande",4,1]
+    ["Panzerotto","pomodoro e mozzarella",3,{veg:1}],
+    ["Popizze, 6 pezzi","pastella fritta e sale grosso",3.5,{veg:1}],
+    ["Patatine","porzione grande",4,{veg:1}]
   ]],
   ["Da bere", "", [
     ["Acqua 50 cl","naturale o frizzante",1.5],
@@ -209,14 +231,22 @@ const MENU = [
     ["Peroni 66 cl","",4]
   ]]
 ];
+/* orari in ore decimali; oltre 24 = dopo mezzanotte */
 const HOURS = {1:null,2:[[18.5,23.5]],3:[[18.5,23.5]],4:[[18.5,23.5]],5:[[18.5,24.5]],6:[[12,15],[18.5,24.5]],0:[[12,15],[18.5,23.5]]};
 const DAYS = ["Domenica","Lunedì","Martedì","Mercoledì","Giovedì","Venerdì","Sabato"];
+const FREE_FROM = 20, FEE = 2, PREP = {ritiro:20/60, consegna:40/60};
 
 const eur = n => n.toFixed(2).replace(".",",")+" €";
 const hm = h => { const H=Math.floor(h)%24, M=Math.round((h%1)*60); return String(H).padStart(2,"0")+":"+String(M).padStart(2,"0"); };
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const slug = s => s.toLowerCase().replace(/[^a-z]+/g,"-");
-const cart = new Map();
 const waIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>';
+
+/* stato salvato: l'ordine resta se ricarichi la pagina */
+const saved = JSON.parse(localStorage.getItem("danino")||"{}");
+const cart = new Map(saved.cart||[]);
+const form = Object.assign({mode:"ritiro",name:"",time:"",addr:"",notes:""}, saved.form||{});
+const save = () => localStorage.setItem("danino", JSON.stringify({cart:[...cart], form}));
 
 /* menu */
 const menuEl=document.getElementById("menu"), catsEl=document.getElementById("cats");
@@ -224,11 +254,13 @@ MENU.forEach(([cat,note,items])=>{
   catsEl.insertAdjacentHTML("beforeend",`<li><a href="#${slug(cat)}">${cat}</a></li>`);
   const sec=document.createElement("section"); sec.className="cat"; sec.id=slug(cat);
   sec.innerHTML=`<h2 class="cond">${cat}</h2>${note?`<p class="note">${note}</p>`:""}`;
-  items.forEach(([name,desc,price,veg])=>{
-    const r=document.createElement("div"); r.className="row"; r.dataset.name=name;
+  items.forEach(([name,desc,price,f={}])=>{
+    const bits=[desc, f.veg&&'<span class="veg">vegetariana</span>', f.star&&`<span class="star">${f.star}</span>`].filter(Boolean).join(", ");
+    const q=cart.get(name)?.q||0;
+    const r=document.createElement("div"); r.className="row"+(q?" has":""); r.dataset.name=name;
     r.innerHTML=`<div class="line"><h3>${name}</h3><span class="dots"></span><span class="price">${eur(price)}</span></div>
-      <p class="desc">${desc}${veg&&desc?", ":""}${veg?'<span class="veg">vegetariana</span>':""}</p>
-      <div class="ctrl"><button class="minus" aria-label="Togli una ${name}">−</button><output aria-live="polite">0</output><button class="add" aria-label="Aggiungi una ${name}">+</button></div>`;
+      <p class="desc">${bits}</p>
+      <div class="ctrl"><button class="minus" aria-label="Togli una ${name}">−</button><output aria-live="polite">${q}</output><button class="add" aria-label="Aggiungi una ${name}">+</button></div>`;
     r.querySelector(".add").onclick=()=>change(name,price,1);
     r.querySelector(".minus").onclick=()=>change(name,price,-1);
     sec.appendChild(r);
@@ -236,23 +268,41 @@ MENU.forEach(([cat,note,items])=>{
   menuEl.appendChild(sec);
 });
 
-/* orari e stato */
-const hoursEl=document.getElementById("hours");
+/* orari, stato, fasce orarie */
 const now=new Date(), d=now.getDay(), h=now.getHours()+now.getMinutes()/60;
+const hoursEl=document.getElementById("hours");
 [1,2,3,4,5,6,0].forEach(i=>{
   const t=HOURS[i]?HOURS[i].map(([a,b])=>hm(a)+"–"+hm(b)).join(", "):"Chiuso";
   hoursEl.insertAdjacentHTML("beforeend",`<tr class="${i===d?"today":""}"><td>${DAYS[i]}</td><td>${t}</td></tr>`);
 });
+const lateYesterday=(HOURS[(d+6)%7]||[]).find(([a,b])=>b>24&&h<b-24);
+const openNow=(HOURS[d]||[]).find(([a,b])=>h>=a&&h<b);
+const isOpen=!!(openNow||lateYesterday);
 (function(){
   const st=document.getElementById("status");
-  const yd=(d+6)%7, late=(HOURS[yd]||[]).find(([a,b])=>b>24&&h<b-24);
-  const open=(HOURS[d]||[]).find(([a,b])=>h>=a&&h<b) || late;
-  if(open){ st.textContent="Aperto ora, fino alle "+hm(late?late[1]:open[1]); return; }
+  if(isOpen){ st.textContent="Aperto ora, fino alle "+hm(lateYesterday?lateYesterday[1]:openNow[1]); return; }
   st.classList.add("closed");
   const later=(HOURS[d]||[]).find(([a])=>a>h);
   if(later){ st.textContent="Chiuso, apre alle "+hm(later[0]); return; }
   for(let k=1;k<=7;k++){ const nd=(d+k)%7; if(HOURS[nd]){ st.textContent="Chiuso, riapre "+(k===1?"domani":DAYS[nd].toLowerCase())+" alle "+hm(HOURS[nd][0][0]); return; } }
 })();
+function slots(mode){
+  /* fasce da 15 minuti tra adesso + tempo di preparazione e la chiusura; se oggi è finita, la prossima apertura */
+  const out=[], step=.25, prep=PREP[mode];
+  const ranges=(HOURS[d]||[]).map(r=>[r[0],r[1],""]);
+  if(lateYesterday) ranges.unshift([0,lateYesterday[1]-24,""]);
+  for(const [a,b] of ranges){
+    let t=Math.ceil(Math.max(a+prep,h+prep)/step)*step;
+    for(;t<=b-step;t+=step) out.push(hm(t));
+  }
+  if(out.length) return ["Prima possibile",...out];
+  for(let k=1;k<=7;k++){ const nd=(d+k)%7; if(HOURS[nd]){
+    const day=k===1?"domani":DAYS[nd].toLowerCase(), [a,b]=HOURS[nd][0];
+    for(let t=a+prep;t<=b-step;t+=step) out.push(day+" "+hm(Math.ceil(t/step)*step));
+    return [...new Set(out)];
+  }}
+  return ["Prima possibile"];
+}
 
 /* ordine */
 function change(name,price,dlt){
@@ -260,50 +310,66 @@ function change(name,price,dlt){
   q>0?cart.set(name,{q,price}):cart.delete(name);
   const r=menuEl.querySelector(`.row[data-name="${CSS.escape(name)}"]`);
   r.classList.toggle("has",q>0); r.querySelector("output").textContent=Math.max(q,0);
-  render();
+  save(); render(true);
 }
-const totals=()=>{let n=0,s=0;cart.forEach(v=>{n+=v.q;s+=v.q*v.price});return{n,s}};
-const form={mode:"ritiro",name:"",time:"Prima possibile",addr:""};
+function totals(){
+  let n=0,s=0; cart.forEach(v=>{n+=v.q;s+=v.q*v.price});
+  const fee=form.mode==="consegna"&&s<FREE_FROM?FEE:0;
+  return {n,s,fee,t:s+fee};
+}
 function message(){
+  const {s,fee,t}=totals();
   let m=`Ciao, vorrei ordinare${form.name?", sono "+form.name:""}:\n`;
   cart.forEach((v,k)=>m+=`- ${v.q} ${k} (${eur(v.q*v.price)})\n`);
-  m+=`Totale: ${eur(totals().s)}\n`;
+  if(form.mode==="consegna") m+=`Consegna: ${fee?eur(fee):"gratis"}\n`;
+  m+=`Totale: ${eur(t)}\n`;
   m+=form.mode==="ritiro"?`Ritiro al banco, orario: ${form.time}`:`Consegna, orario: ${form.time}\nIndirizzo: ${form.addr||"(da indicare)"}`;
+  if(form.notes) m+=`\nNote: ${form.notes}`;
   return m;
 }
 function orderHTML(){
-  const {n,s}=totals();
+  const {n,s,fee,t}=totals();
   if(!n) return `<h2 class="cond">Il tuo ordine</h2><p class="empty">Ancora vuoto. Premi + accanto a quello che vuoi.</p>`;
+  const opts=slots(form.mode);
+  if(!opts.includes(form.time)) form.time=opts[0];
   let li=""; cart.forEach((v,k)=>li+=`<li><span>${v.q} × ${k}</span><span>${eur(v.q*v.price)}</span></li>`);
-  const times=["Prima possibile","19:30","20:00","20:30","21:00","21:30","22:00","22:30"].map(t=>`<option${t===form.time?" selected":""}>${t}</option>`).join("");
+  if(form.mode==="consegna") li+=`<li class="fee"><span>Consegna</span><span>${fee?eur(fee):"gratis"}</span></li>`;
+  const missing=FREE_FROM-s;
+  const nudge=form.mode==="consegna"&&missing>0?`<p class="nudge">Aggiungi <b>${eur(missing)}</b> e la consegna è gratis.</p>`:`<div style="height:8px"></div>`;
+  const closed=!isOpen?`<p class="warn">Adesso siamo chiusi: puoi già mandare l'ordine, te lo confermiamo all'apertura.</p>`:"";
   return `<h2 class="cond">Il tuo ordine</h2><ul class="lines">${li}</ul>
-    <div class="tot"><span>Totale</span><span>${eur(s)}</span></div>
+    <div class="tot"><span>Totale</span><span>${eur(t)}</span></div>${nudge}
     <div class="seg" role="radiogroup" aria-label="Ritiro o consegna">
       <label><input type="radio" name="mode-X" value="ritiro"${form.mode==="ritiro"?" checked":""}><span>Ritiro</span></label>
       <label><input type="radio" name="mode-X" value="consegna"${form.mode==="consegna"?" checked":""}><span>Consegna</span></label>
     </div>
-    <div class="field"><label>Nome<input data-f="name" value="${form.name}" autocomplete="given-name"></label></div>
-    <div class="field"><label>Orario<select data-f="time">${times}</select></label></div>
-    ${form.mode==="consegna"?`<div class="field"><label>Indirizzo<input data-f="addr" value="${form.addr}" autocomplete="street-address" placeholder="Via, numero, citofono"></label></div>`:""}
+    <div class="field"><label>Nome<input data-f="name" value="${esc(form.name)}" autocomplete="given-name"></label></div>
+    <div class="field"><label>Orario<select data-f="time">${opts.map(o=>`<option${o===form.time?" selected":""}>${o}</option>`).join("")}</select></label></div>
+    ${form.mode==="consegna"?`<div class="field"><label>Indirizzo<input data-f="addr" value="${esc(form.addr)}" autocomplete="street-address" placeholder="Via, numero, citofono"></label></div>`:""}
+    <div class="field"><label>Note per la cucina<input data-f="notes" value="${esc(form.notes)}" placeholder="Es. ben cotta, senza origano"></label></div>
+    ${closed}
     <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(message())}">${waIcon}Ordina su WhatsApp</a>
     <p class="hint">Si apre WhatsApp con l'ordine già scritto. In questa demo scegli tu a chi mandarlo; nel sito vero arriva alla pizzeria.</p>`;
 }
 function mount(el,key){
   el.innerHTML=orderHTML().replaceAll("mode-X","mode-"+key);
-  el.querySelectorAll(`input[name=mode-${key}]`).forEach(r=>r.onchange=()=>{form.mode=r.value;render(key);});
+  el.querySelectorAll(`input[name=mode-${key}]`).forEach(r=>r.onchange=()=>{form.mode=r.value;save();render();});
   el.querySelectorAll("[data-f]").forEach(f=>{
-    const ev=f.tagName==="SELECT"?"onchange":"oninput";
-    f[ev]=()=>{form[f.dataset.f]=f.value;el.querySelector(".btn-wa").href="https://wa.me/?text="+encodeURIComponent(message());};
+    f[f.tagName==="SELECT"?"onchange":"oninput"]=()=>{
+      form[f.dataset.f]=f.value; save();
+      el.querySelector(".btn-wa").href="https://wa.me/?text="+encodeURIComponent(message());
+    };
   });
 }
 const ticket=document.getElementById("ticket"), sheet=document.getElementById("sheet"), sb=document.getElementById("sheet-body"), bg=document.getElementById("bg");
-function render(){
-  const {n,s}=totals();
+function render(bump){
+  const {n,t}=totals();
   mount(ticket,"t");
   if(sheet.classList.contains("open")) n?mount(sb,"s"):closeSheet();
+  if(bump){ const tt=ticket.querySelector(".tot"); if(tt){tt.classList.add("bump");setTimeout(()=>tt.classList.remove("bump"),400);} }
   document.getElementById("bar").classList.toggle("show",n>0);
   document.getElementById("count").textContent=n+(n===1?" prodotto":" prodotti");
-  document.getElementById("sum").textContent=eur(s);
+  document.getElementById("sum").textContent=eur(t);
 }
 function openSheet(){mount(sb,"s");sheet.classList.add("open");bg.classList.add("open");document.getElementById("close").focus();}
 function closeSheet(){sheet.classList.remove("open");bg.classList.remove("open");}
@@ -312,7 +378,7 @@ document.getElementById("close").onclick=closeSheet;
 bg.onclick=closeSheet;
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet();});
 
-/* categoria attiva */
+/* categoria attiva nella barra */
 const links=[...catsEl.querySelectorAll("a")];
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.hash==="#"+e.target.id));}),{rootMargin:"-40% 0px -55% 0px"});
 menuEl.querySelectorAll(".cat").forEach(s=>io.observe(s));
