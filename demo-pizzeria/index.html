@@ -72,19 +72,17 @@
   .status::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--open);box-shadow:0 0 0 4px rgba(59,181,74,.18)}
   .status.closed::before{background:var(--mute);box-shadow:0 0 0 4px rgba(163,154,146,.18)}
 
-  .stage{position:relative;aspect-ratio:1/1;max-width:560px;width:100%;justify-self:end}
-  .peel{position:absolute;left:12%;top:2%;width:76%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#e24a3e,#c5352b 70%);box-shadow:inset 0 0 0 10px rgba(0,0,0,.08),0 30px 60px rgba(0,0,0,.45)}
-  .handle{position:absolute;left:24%;top:66%;width:11%;height:36%;border-radius:0 0 40px 40px;background:linear-gradient(90deg,#c5352b,#b02e25);transform:rotate(28deg);transform-origin:top center}
-  .spin{position:absolute;left:19%;top:9%;width:62%;aspect-ratio:1;animation:spin 90s linear infinite;filter:drop-shadow(0 14px 18px rgba(0,0,0,.35))}
-  .spin svg{width:100%;height:100%}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  .badge{position:absolute;left:2%;top:74%;width:118px;height:118px;border-radius:50%;background:var(--cream);color:var(--ink);display:grid;place-content:center;text-align:center;box-shadow:0 0 0 6px var(--night),0 0 0 7px rgba(247,244,239,.35);transform:rotate(-8deg)}
+  .stage{position:relative;aspect-ratio:1/1;max-width:580px;width:100%;justify-self:end}
+  .ring{position:absolute;right:2%;top:2%;width:64%;aspect-ratio:1;border-radius:50%;border:30px solid var(--red)}
+  .polaroid{background:var(--cream);color:var(--ink);padding:12px 12px 16px;box-shadow:0 20px 40px rgba(0,0,0,.45)}
+  .polaroid .pic{aspect-ratio:1;background:#221e1c;overflow:hidden}
+  .polaroid .pic img{width:100%;height:100%;object-fit:cover;display:block}
+  .stage .big{position:absolute;left:0;top:12%;width:70%;transform:rotate(-4deg)}
+  .stage .big .pic{aspect-ratio:4/3}
+  .stage .small{position:absolute;right:0;top:48%;width:44%;transform:rotate(6deg)}
+  .badge{position:absolute;left:30%;top:80%;width:118px;height:118px;border-radius:50%;background:var(--cream);color:var(--ink);display:grid;place-content:center;text-align:center;box-shadow:0 0 0 6px var(--night),0 0 0 7px rgba(247,244,239,.35);transform:rotate(-8deg)}
   .badge small{font-size:11px;font-weight:700;letter-spacing:.2em}
   .badge b{font-family:"Young Serif",serif;font-weight:400;font-size:34px;line-height:1}
-  .polaroid{background:var(--cream);color:var(--ink);padding:12px 12px 16px;box-shadow:0 20px 40px rgba(0,0,0,.45)}
-  .polaroid .pic{aspect-ratio:1;background:#221e1c;display:grid;place-items:center;overflow:hidden}
-  .polaroid .pic svg{width:86%;height:86%}
-  .stage .polaroid{position:absolute;right:0;top:56%;width:38%;transform:rotate(7deg)}
   .polaroid figcaption{font-family:"Young Serif",serif;font-size:18px;margin-top:10px;text-align:center}
 
   .facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:72px}
@@ -112,13 +110,14 @@
   .dish .rings circle{transition:stroke-dashoffset .8s cubic-bezier(.6,0,.2,1)}
   .dish .art{position:absolute;inset:6%;opacity:0;transform:rotate(-70deg) scale(.86);transition:opacity .6s,transform .9s cubic-bezier(.3,.1,.2,1)}
   .dish .art.on{opacity:1;transform:none}
-  .dish .art svg{width:100%;height:100%;filter:drop-shadow(0 18px 30px rgba(0,0,0,.5))}
+  .dish .art img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;box-shadow:0 24px 50px rgba(0,0,0,.6)}
   .counter{font-family:"Young Serif",serif;font-size:30px;margin-top:40px}
   .counter small{font-size:18px;color:var(--mute)}
 
   .cat{padding-bottom:88px}
   .cat-head{display:flex;align-items:flex-end;gap:18px}
   .mini{display:none;width:72px;height:72px;flex:none}
+  .mini img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
   .num{font-family:"Young Serif",serif;color:var(--red);font-size:18px}
   .cat h3{font-size:clamp(36px,3.6vw,48px);line-height:1.05;margin-top:4px}
   .cat > p{color:var(--mute);margin:12px 0 18px;max-width:42ch}
@@ -166,7 +165,7 @@
   .cards .buy button{font-weight:700;border-bottom:2px solid var(--red);padding-bottom:1px}
 
   /* orari */
-  .visit{padding:140px 0;background:radial-gradient(circle at 78% 45%,rgba(229,84,74,.16),transparent 45%)}
+  .visit{padding:140px 0;background:radial-gradient(circle at 78% 45%,rgba(229,84,74,.18),transparent 45%),linear-gradient(rgba(18,16,16,.84),rgba(18,16,16,.94)),url(img/forno-brace.jpg) center/cover}
   .visit-grid{display:grid;grid-template-columns:1fr 460px;gap:72px;align-items:center}
   .card{background:var(--cream);color:var(--ink);border-radius:18px;padding:34px}
   .card .status{color:var(--ink);margin:0 0 18px}
@@ -193,6 +192,8 @@
   footer table{font-size:14px;color:var(--cream2)}
   footer td{border-color:var(--line);padding:8px 0}
   footer tr.today td:first-child::after{content:none}
+  .credits{margin-top:40px;font-size:12px;line-height:1.7}
+  .credits summary{cursor:pointer;color:var(--cream2)}
   .legal{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:56px;padding:22px 0 30px;font-size:13px}
 
   /* ordine: pulsante e pannello */
@@ -264,6 +265,8 @@
     .bar .btn{padding:0 16px}
     .ctas .btn{flex:1 1 100%}
     .badge{width:92px;height:92px}
+    .stage .polaroid{padding:8px 8px 10px}
+    .stage figcaption{font-size:13px;margin-top:6px}
     .badge b{font-size:26px}
     .cards{margin:0 -20px;padding:30px 20px 40px}
     .card{padding:24px}
@@ -315,11 +318,10 @@
           <p class="status" id="status"></p>
         </div>
         <div class="stage" aria-hidden="true">
-          <div class="handle"></div>
-          <div class="peel"></div>
-          <div class="spin" data-art="margherita"></div>
+          <div class="ring"></div>
+          <figure class="polaroid big"><div class="pic"><img src="img/forno-pala.jpg" alt=""></div><figcaption>Il forno, sempre acceso</figcaption></figure>
+          <figure class="polaroid small"><div class="pic"><img src="img/margherita.jpg" alt=""></div><figcaption>La Margherita</figcaption></figure>
           <div class="badge"><small>DAL</small><b>1996</b></div>
-          <figure class="polaroid"><div class="pic" data-art="barese"></div><figcaption>La Barese</figcaption></figure>
         </div>
       </div>
       <div class="facts">
@@ -420,6 +422,18 @@
         <table><tbody id="hours2"></tbody></table>
       </div>
     </div>
+    <details class="credits"><summary>Crediti foto</summary>
+      Foto da Wikimedia Commons:
+      <a href="https://commons.wikimedia.org/wiki/File:Pizza_baking_in_Wood-fired_oven.jpg">forno</a> di Jared Tarbell (CC BY 2.0);
+      <a href="https://commons.wikimedia.org/wiki/File:Margherita_Originale.JPG">margherita</a> di Mario56 (CC BY-SA 3.0);
+      <a href="https://commons.wikimedia.org/wiki/File:Pizza-napoletana.jpg">pizza napoletana</a> di Fabryx98 (CC BY-SA 4.0);
+      <a href="https://commons.wikimedia.org/wiki/File:Pizza_Margherita_(14703152728).jpg">pomodorini</a> di jeffreyw (CC BY 2.0);
+      <a href="https://commons.wikimedia.org/wiki/File:Wood_Fired_Pizza.jpg">pizza al salame</a> di oakwoodfirepizza.com (CC BY-SA 4.0);
+      <a href="https://commons.wikimedia.org/wiki/File:Puglia_-_panzerotti_-_Artigiano_in_Fiera_2023.jpg">panzerotti</a> di Saggittarius A (CC BY 4.0);
+      <a href="https://commons.wikimedia.org/wiki/File:Brick-oven-thumbnail.jpg">fuoco</a> di Beboplu (CC0);
+      <a href="https://commons.wikimedia.org/wiki/File:Wood_fire_brick_oven_for_baking_pizza.jpg">brace</a> di Basheer Tome (CC BY 2.0).
+      Foto ridimensionate.
+    </details>
     <div class="legal">
       <span>Sito dimostrativo realizzato da Francesco.</span>
       <span>Nome, indirizzo, telefono, prezzi e orari sono inventati.</span>
@@ -438,31 +452,32 @@
 
 <script>
 const MENU = [
-  ["Pizze rosse", "Pomodoro San Marzano, impasto a 48 ore, cottura nel forno a legna.", "margherita", [
+  ["Pizze rosse", "Pomodoro San Marzano, impasto a 48 ore, cottura nel forno a legna.", "napoletana", [
     ["Margherita","fiordilatte, basilico",6.5,{veg:1,star:"la più ordinata"}],
     ["Marinara","aglio, origano, olio extravergine",5.5,{veg:1}],
     ["Diavola","fiordilatte, salame piccante",8],
     ["Capricciosa","fiordilatte, cotto, funghi, carciofi, olive",9],
     ["Prosciutto e funghi","fiordilatte, cotto, champignon",8]
   ]],
-  ["Pizze bianche", "Senza pomodoro. Qui c'è la Barese, quella con le cime di rapa.", "barese", [
+  ["Pizze bianche", "Senza salsa di pomodoro. Qui c'è la Barese, quella con le cime di rapa.", "pomodorini", [
     ["Barese","cime di rapa, salsiccia, provola affumicata",10,{star:"la nostra specialità"}],
     ["Quattro formaggi","fiordilatte, gorgonzola, provola, grana",8.5,{veg:1}],
     ["Mortadella e pistacchio","mortadella, pistacchio, stracciatella",11],
+    ["Pomodorini e basilico","fiordilatte, pomodorini, basilico, olio a crudo",8,{veg:1}],
     ["Burrata e crudo","pomodorini, burrata a crudo, crudo di Parma",11.5]
   ]],
-  ["Fritti", "Fritti al momento, da mangiare finché scottano.", "fritti", [
+  ["Fritti", "Fritti al momento, da mangiare finché scottano.", "panzerotti", [
     ["Panzerotto","pomodoro e mozzarella",3,{veg:1}],
     ["Popizze, 6 pezzi","pastella fritta e sale grosso",3.5,{veg:1}],
     ["Patatine","porzione grande",4,{veg:1}]
   ]],
-  ["Da bere", "Fredde, dal frigo dietro al banco.", "tappo", [
+  ["Da bere", "Fredde, dal frigo dietro al banco.", "fuoco", [
     ["Acqua 50 cl","naturale o frizzante",1.5],
     ["Lattina","Coca-Cola, aranciata, chinotto",2.5],
     ["Peroni 66 cl","",4]
   ]]
 ];
-const SPECIAL = [["Barese","barese","Pizza bianca"],["Mortadella e pistacchio","mortadella","Pizza bianca"],["Panzerotto","fritti","Fritti"],["Margherita","margherita","Pizza rossa"]];
+const SPECIAL = [["Margherita","napoletana","Pizza rossa"],["Diavola","salame","Pizza rossa"],["Pomodorini e basilico","pomodorini","Pizza bianca"],["Panzerotto","panzerotti","Fritti"]];
 const MARQUEE = [["Forno a legna","Impasto 48 ore","Cime di rapa","Popizze calde","Pomodoro San Marzano"],["Madonnella","Chiusi il lunedì","Consegna in zona","Ordini su WhatsApp","Ritiro al banco"]];
 /* orari in ore decimali; oltre 24 = dopo mezzanotte */
 const HOURS = {1:null,2:[[18.5,23.5]],3:[[18.5,23.5]],4:[[18.5,23.5]],5:[[18.5,24.5]],6:[[12,15],[18.5,24.5]],0:[[12,15],[18.5,23.5]]};
@@ -477,57 +492,8 @@ const priceOf = n => MENU.flatMap(c=>c[3]).find(i=>i[0]===n)[2];
 const waIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>';
 document.querySelectorAll(".wa-i").forEach(e=>e.outerHTML=waIcon);
 
-/* ---------- illustrazioni disegnate in SVG ---------- */
-let uid=0;
-function rnd(seed){return()=>{seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
-function spots(R,n,maxR,gap){const p=[];for(let k=0;k<n*40&&p.length<n;k++){const a=R()*6.283,r=Math.sqrt(R())*maxR,x=100+Math.cos(a)*r,y=100+Math.sin(a)*r;if(p.every(q=>Math.hypot(q[0]-x,q[1]-y)>gap))p.push([x,y]);}return p}
-const blob=(x,y,r,R,fill)=>{let d="";const n=9;for(let i=0;i<=n;i++){const a=i/n*6.283,rr=r*(.8+R()*.35);d+=(i?"L":"M")+(x+Math.cos(a)*rr).toFixed(1)+" "+(y+Math.sin(a)*rr).toFixed(1)}return`<path d="${d}Z" fill="${fill}" stroke="${fill}" stroke-width="${(r*.5).toFixed(1)}" stroke-linejoin="round"/>`};
-const leaf=(x,y,rot,s)=>`<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><path d="M0 -10C7 -5 7 5 0 10C-7 5 -7 -5 0 -10Z" fill="#3f7d36"/><path d="M0 -9V9" stroke="#2b5925" stroke-width=".9"/></g>`;
-function pizza(kind){
-  const id=++uid, R=rnd(kind.length*131), bianca=kind!=="margherita";
-  let s=`<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><defs>
-    <radialGradient id="c${id}"><stop offset=".8" stop-color="#ebbd78"/><stop offset=".93" stop-color="#d2924a"/><stop offset="1" stop-color="#a8682f"/></radialGradient>
-    <radialGradient id="s${id}" cx=".45" cy=".4"><stop offset="0" stop-color="#dc4a2d"/><stop offset="1" stop-color="#b52d1b"/></radialGradient></defs>
-    <circle cx="100" cy="100" r="96" fill="url(#c${id})"/>`;
-  for(let i=0;i<26;i++){const a=R()*6.283,r=86+R()*9;s+=`<circle cx="${(100+Math.cos(a)*r).toFixed(1)}" cy="${(100+Math.sin(a)*r).toFixed(1)}" r="${(1.2+R()*3).toFixed(1)}" fill="#4a2a17" opacity="${(.3+R()*.35).toFixed(2)}"/>`}
-  s+=bianca?`<circle cx="100" cy="100" r="81" fill="#f3e8cf"/>`:`<circle cx="100" cy="100" r="81" fill="url(#s${id})"/>`;
-  if(bianca) spots(R,10,70,22).forEach(([x,y])=>s+=blob(x,y,8+R()*6,R,"#e9d6a8"));
-  if(kind==="margherita"){
-    spots(R,12,66,30).forEach(([x,y])=>s+=blob(x,y,9+R()*5,R,"#fbf4e1"));
-    spots(R,6,58,38).forEach(([x,y])=>s+=leaf(x,y,R()*360,1+R()*.3));
-  }
-  if(kind==="barese"){
-    spots(R,8,64,26).forEach(([x,y])=>s+=blob(x,y,7+R()*4,R,"#d9b26c"));
-    spots(R,9,66,26).forEach(([x,y])=>{s+=blob(x,y,8,R,"#2f5b2a")+blob(x+5,y-3,5,R,"#41783a")+`<circle cx="${x-3}" cy="${y-2}" r="1.6" fill="#c8bb4f"/><circle cx="${x+2}" cy="${y+3}" r="1.3" fill="#c8bb4f"/>`});
-    spots(R,14,70,16).forEach(([x,y])=>s+=blob(x,y,3.5+R()*2,R,"#94503a"));
-  }
-  if(kind==="mortadella"){
-    spots(R,7,56,34).forEach(([x,y])=>{const r=R()*180;s+=`<g transform="translate(${x} ${y}) rotate(${r})"><ellipse rx="17" ry="11" fill="#eaa9a3" stroke="#d68984" stroke-width="1.4"/><ellipse rx="10" ry="6" fill="none" stroke="#f3c6c0" stroke-width="1.2"/><circle cx="-6" cy="2" r="1" fill="#fff"/><circle cx="5" cy="-3" r="1" fill="#fff"/></g>`});
-    spots(R,7,62,28).forEach(([x,y])=>s+=blob(x,y,6+R()*4,R,"#fffdf6"));
-    for(let i=0;i<60;i++){const a=R()*6.283,r=Math.sqrt(R())*72;s+=`<circle cx="${(100+Math.cos(a)*r).toFixed(1)}" cy="${(100+Math.sin(a)*r).toFixed(1)}" r="${(.9+R()*1.4).toFixed(1)}" fill="${R()>.5?"#8db04a":"#6f9338"}"/>`}
-  }
-  return s+"</svg>";
-}
-function fritti(){
-  const id=++uid, R=rnd(77);
-  let s=`<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><defs>
-    <linearGradient id="g${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8ad55"/><stop offset="1" stop-color="#c47f2f"/></linearGradient>
-    <radialGradient id="b${id}" cx=".35" cy=".35"><stop offset="0" stop-color="#f4c879"/><stop offset="1" stop-color="#c9842f"/></radialGradient></defs>
-    <circle cx="100" cy="100" r="96" fill="#efe7da"/><circle cx="100" cy="100" r="78" fill="none" stroke="#dcd0bd" stroke-width="1.5"/>`;
-  [[92,86,-20],[112,118,160]].forEach(([x,y,r])=>{s+=`<g transform="translate(${x} ${y}) rotate(${r})"><path d="M-44 0A44 44 0 0 1 44 0Z" fill="url(#g${id})"/><path d="M-44 0H44" stroke="#a9692a" stroke-width="5" stroke-dasharray="3 3"/><path d="M-30 -12Q0 -36 30 -12" fill="none" stroke="#f6d08e" stroke-width="3" opacity=".6"/></g>`});
-  [[52,132],[66,150],[148,64],[138,46],[156,84]].forEach(([x,y])=>{const r=10+R()*4;s+=`<circle cx="${x}" cy="${y}" r="${r.toFixed(1)}" fill="url(#b${id})"/><circle cx="${x-3}" cy="${y-4}" r="${(r*.25).toFixed(1)}" fill="#fff" opacity=".35"/>`});
-  for(let i=0;i<14;i++)s+=`<rect x="${(40+R()*120).toFixed(1)}" y="${(40+R()*120).toFixed(1)}" width="2.2" height="2.2" fill="#fff" opacity=".9"/>`;
-  return s+"</svg>";
-}
-function tappo(){
-  let d="";for(let i=0;i<=42;i++){const a=i/42*6.283,r=i%2?88:96;d+=(i?"L":"M")+(100+Math.cos(a)*r).toFixed(1)+" "+(100+Math.sin(a)*r).toFixed(1)}
-  return`<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><path d="${d}Z" fill="#b92f25" stroke="#b92f25" stroke-width="6" stroke-linejoin="round"/>
-    <circle cx="100" cy="100" r="76" fill="#d8463a"/><circle cx="100" cy="100" r="66" fill="none" stroke="#f7f4ef" stroke-width="1.5" stroke-dasharray="2 4"/>
-    <text x="100" y="98" text-anchor="middle" font-family="Young Serif,Georgia,serif" font-size="30" fill="#f7f4ef">Da Nino</text>
-    <text x="100" y="124" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="700" font-size="11" letter-spacing="4" fill="#f7f4ef">FRESCA</text></svg>`;
-}
-const art=k=>k==="fritti"?fritti():k==="tappo"?tappo():pizza(k);
-document.querySelectorAll("[data-art]").forEach(e=>e.innerHTML=art(e.dataset.art));
+/* foto vere da Wikimedia Commons (crediti nel piede) */
+const art=(k,alt="")=>`<img src="img/${k}.jpg" alt="${alt}" loading="lazy">`;
 
 /* fascia che scorre */
 MARQUEE.forEach((words,i)=>{const html=words.map(w=>`<span>${w}</span>`).join("");document.getElementById("mq"+(i+1)).innerHTML=html.repeat(4);});
@@ -567,7 +533,7 @@ const catIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setC
 catsEl.querySelectorAll(".cat").forEach(s=>catIO.observe(s));
 
 /* specialità */
-document.getElementById("cards").innerHTML=SPECIAL.map(([n,k,t])=>`<figure class="polaroid"><div class="pic">${art(k)}</div>
+document.getElementById("cards").innerHTML=SPECIAL.map(([n,k,t])=>`<figure class="polaroid"><div class="pic">${art(k,n)}</div>
   <figcaption><small>${t.toUpperCase()}</small>${n}</figcaption>
   <div class="buy"><span>${eur(priceOf(n))}</span><button data-add="${n}">+ Aggiungi</button></div></figure>`).join("");
 document.querySelectorAll("[data-add]").forEach(b=>b.onclick=()=>{const n=b.dataset.add;change(n,priceOf(n),1);b.textContent="Aggiunta ✓";setTimeout(()=>b.textContent="+ Aggiungi",1400);});
