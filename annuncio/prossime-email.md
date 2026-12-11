@@ -2,7 +2,7 @@
 
 Email prese dalla pagina eatbu del locale. Stesso modello di email delle altre, firmato Francesco.
 
-## Ancora da mandare (27)
+## Ancora da mandare (69)
 
 | Locale | Città | Pagina provvisoria | Email |
 |---|---|---|---|
@@ -33,6 +33,48 @@ Email prese dalla pagina eatbu del locale. Stesso modello di email delle altre, 
 | Pizzeria Leonardo | Cagliari, Via Puccini 21 | pizzerialeonardocagliari.eatbu.com | fabrizioboi1998@gmail.com |
 | Pizza Car 2 | Cagliari, Piazza Michelangelo 4 | pizzacarcagliari.eatbu.com | tonyvenditti92@gmail.com |
 | Project pizzeria | Cagliari, Via Bellini 10 | projectpizzeria.eatbu.com | project.cagliari@gmail.com |
+| Pizzeria Dal Monte | Bergamo | pizzeriadalmonte.eatbu.com | pizzadalmonte@gmail.com |
+| Pizzantò | Bergamo | pizzaanto.eatbu.com | antonio94coppola@gmail.com |
+| Non solo Pizza | Bergamo | nonsolopizzabergamo.eatbu.com | g21@tiscali.it |
+| Gelateria e Pizzeria Eden | Selvino (BG) | edenpresolana.eatbu.com | edenpresolana@hotmail.com |
+| Sunrise Bar Pizzeria | Varese | sunrise-bar-restaurant-pizzeria-kebab.eatbu.com | jabbarshabbir@gmail.com |
+| Pizzeria Tre Quarti | Trieste, Via di Giarizzole 6 | pizzeria-tre-quarti.eatbu.com | trequartipizzeria@gmail.com |
+| Al Crostino | Trieste, Viale 20 Settembre 38C | alcrostinotrieste.eatbu.com | alcrostino.ts@gmail.com |
+| Pizzeria Calò | Trieste, Riva Nazario Sauro 18/A | pizzeriacalo.eatbu.com | calo_pezzidisicilia@outlook.com |
+| Pizzeria Tazebao | Trieste, Via Lorenzetti 9 | pizzeria-tazebao.eatbu.com | birrificiotazebao@live.it |
+| TicToc Pizza | Trieste, Via Udine 16/a | tictoc.eatbu.com | tictoc.pizza@gmail.com |
+| Università della Pizza | Trieste, Via Nievo 4 | universita-della-pizza.eatbu.com | bozoaleksov@yahoo.com |
+| Osteria Pizzeria Rossetti | Trieste, Via Crispi 45/b | osteria-pizzeria-rossetti-trieste.eatbu.com | genoveseciro1962@gmail.com |
+| La Sfiziosa | Prato, Via S. Martino per Galceti 44 | pizzeria-la-sfiziosa.eatbu.com | rubertopasquale@yahoo.it |
+| MiAmi | Prato, Viale Montegrappa 273 | ristorantepizzeriamiami.eatbu.com | martelli68@gmail.com |
+| Pizzeria Gallery | Prato, Via Roma 317 | pizzeria-gallery.eatbu.com | jpolizzi@inwind.it |
+| Pizzeria Il Guado | Prato, Via Bligny 100 | pizzeria-il-guado.eatbu.com | orietta.angiolini@libero.it |
+| Pizza al Tegamino | Prato, Via Casella 46 | pizzaaltegamino.eatbu.com | pizzaltegamino@gmail.com |
+| La Pizza di Rebe | Prato, Via Soffici 32 | lapizzadirebedidiodatocristiano.eatbu.com | diodatocristiano@gmail.com |
+| Ciri bè | Firenze, Via Pigafetta 7 | ciribe.eatbu.com | ristoranteciribe@outlook.it |
+| Il Panzotto | Firenze, Via di Ugnano 69 | ilpanzottoristorante.eatbu.com | panzottoristorantepizzeria@gmail.com |
+| Pizza & Jazz | Barletta, Via Andria | pizzajazz.eatbu.com | pizzaejazz@hotmail.it |
+| Al Castel | Piazzo Lauriano | alcastelpizzeriabirreria-laurianopiazzo.eatbu.com | barlettagiuse@gmail.com |
+| Vitaliano | Rosolini (SR), Viale Aldo Moro 8 | vitalianoristorantepizzeria.eatbu.com | vitaliano.fronterre@alice.it |
+| Pizzeria Alla Mole | Torino, Via Verdi 10 | pizzeriaallamole.eatbu.com | rodyant58@tiscali.it |
+| Delizia | Torino, Corso Traiano 82 | delizia-ristorante-pizzeria.eatbu.com | delizia.ristorantepizzeria@gmail.com |
+| Pizzeria Gonzales | Torino, Via Mollieres 1 | pizzeria-gonzales.eatbu.com | angeleze0330@yahoo.it |
+| Pizze e Delizie | Torino, Piazza Carducci 165 D | pizzeedeliziecarducci-torino.eatbu.com | davide.giorgiaemanuel@gmail.com |
+| Pizzeria Silvestro | Torino, Corso Trapani 110 | pizzeria-silvestro.eatbu.com | barbaragirardi72@yahoo.com |
+| Fast Pizza | Torino, Via Foligno 107 | fast-pizza-torino.eatbu.com | sanaamilad80@icloud.com |
+| Spizzesco | Torino | spizzesco.eatbu.com | schenanicola@yahoo.it |
+| Hasta la pizza | Asti, Piazza S. Secondo | hasta-la-pizza.eatbu.com | hastalapizza2011@gmail.com |
+| Pizzeria Rosella | Latina, Strada Litoranea | pizzeriarosella.eatbu.com | pizzeriarosella@gmail.com |
+| Testa o Croce | Latina, Piazza Orazio 10 | pizzeria-testa-o-croce.eatbu.com | testaocroce98@gmail.com |
+| Pizzeria Velo | Latina, Via Giustiniano 30 | pizzeria-velo.eatbu.com | velosrl2022@gmail.com |
+| Pizzeria La Fenice | Latina, Via degli Elleni 18 | pizzeria-la-fenice.eatbu.com | pentium@alice.it |
+| Reginella | Reggio Emilia, Via Martiri di Cervarolo 7 | ristorante-pizzeria-reginella.eatbu.com | salvatorejacuzio24@gmail.com |
+| è Pizz'Esco | Reggio Emilia, Viale Risorgimento 48 | e-pizzesco.eatbu.com | pizzesco.re@gmail.com |
+| Kida | Reggio Emilia, Via Fratelli Cervi 71/a | kidaristorantepizzeria.eatbu.com | kidaristorante@gmail.com |
+| Ale's pizza e food | Reggio Emilia | ales-pizza-e-food.eatbu.com | aleservidio89@gmail.com |
+| Dribbling | Ravenna, Via Antica Milizia 50 | dribbling-ristorante-pizzeria.eatbu.com | dribbling.ristorantepizzeria@gmail.com |
+| Emporio della Pizza | Ravenna, Via Faentina 199 | emporiodellapizza.eatbu.com | emporiodellapizza@gmail.com |
+| Da Vinci Pizzeria Gourmet | Rimini, Viale Parigi 4 | pizzeriadavincilartedelgustorimini.eatbu.com | davinci.lartedelgusto@gmail.com |
 
 ## Inviate l'11/12 (terzo giro, 20)
 
