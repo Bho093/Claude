@@ -2,7 +2,11 @@
 
 Email prese dalla pagina eatbu del locale. Stesso modello di email delle altre, firmato Francesco.
 
-## Ancora da mandare (69)
+## Ancora da mandare (0)
+
+Tutte inviate. Da cercare nuove pizzerie.
+
+## Inviate l'11/12 (quarto giro, 69)
 
 | Locale | Città | Pagina provvisoria | Email |
 |---|---|---|---|
@@ -101,4 +105,4 @@ Email prese dalla pagina eatbu del locale. Stesso modello di email delle altre, 
 | Pizza Saffi | Parma, Strada Saffi 40 | pizzasaffi.eatbu.com | vikkaemga@gmail.com |
 | La Basilica | Pisa, Via Livornese 1257 | ristorantepizzerialabasilica.eatbu.com | manuelemarongiu27@gmail.com |
 
-Inviate in totale l'11/12: 66 (25 + 21 + 20). Consiglio: circa 20-25 al giorno.
+Inviate in totale l'11/12: 135 (25 + 21 + 20 + 69). Consiglio: circa 20-25 al giorno.
