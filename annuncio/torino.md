@@ -78,3 +78,28 @@ Prezzi da 290 €.
 **Se dice "ci devo pensare":** chiedi il numero WhatsApp e scrivigli il giorno dopo con la foto dell'anteprima.
 
 **Quanti:** prova a farne 10 in un pomeriggio, tutti nella stessa zona. Sceglili prima su Google Maps cercando "pizzeria" o "bar" nel tuo quartiere: quelli che nella scheda non hanno il pulsante "Sito web" sono i migliori da visitare.
+
+---
+
+## 4. Pizzerie da visitare (trovate il 12/12)
+
+Prima di andare apri ognuna su Google Maps: verifica che sia ancora aperta, gli orari, e che non abbia un sito nella scheda.
+
+**Giro 1, Vanchiglia (stessa via, 3 in mezz'ora):**
+- Vesuvio, Via Vanchiglia 24, tel. 011 8124369 (nessun sito nell'elenco)
+- Bar Pizzeria Napoleone, Via Vanchiglia 18, tel. 327 6592868 (nessun sito nell'elenco)
+- Pizzeria Millemiglia, Via Vanchiglia 42 (nessun sito nell'elenco)
+
+**Giro 2, Santa Rita e Mirafiori:**
+- Pizzeria l'antico sapore, Via Buenos Aires 55 C (solo pagina provvisoria eatbu)
+- Pizzeria Pantheon, Corso Caio Plinio 86, chiusa il mercoledì (solo pagina provvisoria eatbu)
+- Delizia Ristorante Pizzeria, Corso Traiano 82 (solo eatbu; email mandata l'11/12)
+
+**Altre:**
+- L'antica pizzeria da Michele, Via San Quintino 2, vicino a Porta Nuova (solo eatbu)
+- Pizzeria Silvestro, Corso Trapani 110 (solo eatbu; email mandata l'11/12)
+- Pizza Roxy, Via Ragusa 5/G, Barriera di Milano (solo eatbu)
+- Pizzeria da Miky, Via Fratel Teodoreto 9 (solo eatbu)
+
+Con chi ha la pagina eatbu puoi dire: "Ho visto che il vostro sito è su un indirizzo provvisorio".
+Con Delizia e Silvestro: "Vi avevo scritto anche per email".
